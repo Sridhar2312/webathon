@@ -1,0 +1,53 @@
+@import "variables";
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+:root {
+    --nav-height: 70px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: $bg-light;
+    color: $text-dark;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+    padding-top: var(--nav-height);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+// Glassmorphism Utility
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+}
+
+// Animated Gradient Text
+.text-gradient {
+    background: linear-gradient(135deg, $primary-blue, $eco-green);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+// Dark Mode Support (to be toggled by class on body)
+body.dark-mode {
+    background-color: $bg-dark;
+    color: $text-light;
+
+    .glass-panel {
+        background: rgba(17, 24, 39, 0.7);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
